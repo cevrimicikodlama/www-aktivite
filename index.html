@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Tasarım: Boss Savaşı!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="sayfa">
+        <section class="hero-panel">
+            <div class="hero-icerik">
+                <p class="hero-etiket">HTML + CSS + JavaScript Alistirmalari</p>
+                <h1 id="baslik">Cocuklar Icin Web Ustasi Atolyesi</h1>
+                <p class="hero-aciklama">
+                    Sorulari coz, ipuclarini oku ve her dogru cevapla web gelistirme becerilerini guclendir.
+                </p>
+            </div>
+
+            <div class="istatistikler">
+                <div class="istatistik-karti">
+                    <span class="istatistik-etiketi">Konu</span>
+                    <strong id="konu-etiketi">Hazirlaniyor</strong>
+                </div>
+                <div class="istatistik-karti">
+                    <span class="istatistik-etiketi">Seviye</span>
+                    <strong id="seviye-etiketi">Hazirlaniyor</strong>
+                </div>
+                <div class="istatistik-karti">
+                    <span class="istatistik-etiketi">Ilerleme</span>
+                    <strong id="ilerleme-yazisi">0 / 0</strong>
+                </div>
+                <div class="istatistik-karti">
+                    <span class="istatistik-etiketi">Puan</span>
+                    <strong id="puan-sayisi">0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="icerik-grid">
+            <aside class="bilgi-paneli">
+                <h2>Nasil Calisir?</h2>
+                <ul class="bilgi-listesi">
+                    <li>Her soruda once dikkatlice dusun.</li>
+                    <li>HTML, CSS ve JavaScript turlari sirayla ilerler.</li>
+                    <li>Yanlis cevapta ipucunu oku ve tekrar dene.</li>
+                    <li>Dogru cevapta neden dogru oldugunu ogren.</li>
+                    <li>Rozetleri toplayarak tum bolumu tamamla.</li>
+                </ul>
+            </aside>
+
+            <section id="oyun-alani" class="quiz-paneli">
+                <div class="ilerleme-cubugu-kapsayici" aria-hidden="true">
+                    <div id="ilerleme-cubugu" class="ilerleme-cubugu"></div>
+                </div>
+
+                <div id="soru-kutusu" class="soru-karti">
+                    <div class="soru-ust-bilgi">
+                        <span id="soru-sayaci" class="soru-sayaci">Soru 1</span>
+                        <span id="durum-badgesi" class="durum-badgesi">HTML Turu</span>
+                    </div>
+                    <h2 id="soru-metni">Soru yukleniyor...</h2>
+                    <div id="secenekler" class="secenekler-grid"></div>
+                </div>
+
+                <div id="mesaj-kutusu" class="mesaj-kutusu mesaj-bilgi">
+                    Ilk soruyla basla. Her cevap, yeni bir bilgi karti gibi dusunulerek hazirlandi.
+                </div>
+
+                <div id="seviye-ozet-paneli" class="ozet-paneli gizli">
+                    <span class="ozet-etiketi">Seviye Ozeti</span>
+                    <h3 id="ozet-baslik">Tur tamamlandi.</h3>
+                    <p id="ozet-metin">Bu bolumde kac soruyu dogru yaptigini burada goreceksin.</p>
+                    <button id="ozet-devam-buton" class="devam-buton" type="button">Sonraki Seviyeye Gec</button>
+                </div>
+
+                <div class="aksiyon-satiri">
+                    <button id="oyunu-bastan-baslat-buton" class="yardimci-buton" type="button">Oyunu Bastan Baslat</button>
+                </div>
+
+                <div class="odul-bolumu">
+                    <div>
+                        <h3>Kazanilan Rozetler</h3>
+                        <p>Her dogru cevapta bir rozet kazanirsin.</p>
+                    </div>
+                    <div id="puan-alani" class="rozet-alani" aria-live="polite"></div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
